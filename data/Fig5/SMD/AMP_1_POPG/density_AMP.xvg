@@ -1,0 +1,74 @@
+# This file was created Mon Dec 29 15:29:45 2025
+# Created by:
+#                      :-) GROMACS - gmx density, 2022 (-:
+# 
+# Executable:   /storage/public/apps/software/gromacs/gromacs-2022-intel-avx512/bin/gmx_mpi
+# Data prefix:  /storage/public/apps/software/gromacs/gromacs-2022-intel-avx512
+# Working dir:  /storage/public/home/2022110014/hudi/AMP/CG_MD_SMALL/AMP_1/AMP_1_POPG
+# Command line:
+#   gmx_mpi density -f step7_production.xtc -s step7_production.tpr -n index.ndx -o density_AMP.xvg
+# gmx density is part of G R O M A C S:
+#
+# GRowing Old MAkes el Chrono Sweat
+#
+@    title "Partial density"
+@    xaxis  label "Average coordinate (nm)"
+@    yaxis  label "Density (kg m\S-3\N)"
+@TYPE xy
+@ view 0.15, 0.15, 0.75, 0.85
+@ legend on
+@ legend box on
+@ legend loctype view
+@ legend 0.78, 0.8
+@ legend length 2
+@ s0 legend "PROTEIN"
+    0.102509          3.03215
+    0.307527          4.06288
+    0.512544          4.56395
+    0.717562          5.29313
+     0.92258          6.23806
+      1.1276          6.84858
+     1.33262           7.3595
+     1.53763          7.93645
+     1.74265           8.6858
+     1.94767          9.93414
+     2.15269          11.6108
+      2.3577           11.679
+     2.56272          11.3048
+     2.76774           11.496
+     2.97276          10.7933
+     3.17777          9.30889
+     3.38279          8.06412
+     3.58781          7.24613
+     3.79283          7.07079
+     3.99785          7.68883
+     4.20286          8.35541
+     4.40788          9.72622
+      4.6129          9.95071
+     4.81792          10.5534
+     5.02293          10.9516
+     5.22795          11.9551
+     5.43297          12.8919
+     5.63799          12.4827
+     5.84301          11.5532
+     6.04802          11.2371
+     6.25304           12.168
+     6.45806          13.4249
+     6.66308          13.4268
+     6.86809          12.2844
+     7.07311           10.787
+     7.27813          9.96488
+     7.48315          7.91548
+     7.68816          5.99412
+     7.89318          4.57986
+      8.0982          3.95319
+     8.30322          3.31364
+     8.50824          2.37258
+     8.71325          1.96865
+     8.91827          1.87218
+     9.12329          2.25549
+     9.32831          2.41687
+     9.53332          2.47115
+     9.73834          2.43373
+     9.94336          2.65682
+     10.1484          2.94981

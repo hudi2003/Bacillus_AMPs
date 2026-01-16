@@ -1,0 +1,74 @@
+# This file was created Mon Dec 29 15:25:37 2025
+# Created by:
+#                      :-) GROMACS - gmx density, 2022 (-:
+# 
+# Executable:   /storage/public/apps/software/gromacs/gromacs-2022-intel-avx512/bin/gmx_mpi
+# Data prefix:  /storage/public/apps/software/gromacs/gromacs-2022-intel-avx512
+# Working dir:  /storage/public/home/2022110014/hudi/AMP/CG_MD_SMALL/AMP_3/AMP_3_POPC
+# Command line:
+#   gmx_mpi density -f step7_production.xtc -s step7_production.tpr -n index.ndx -o density_AMP.xvg
+# gmx density is part of G R O M A C S:
+#
+# Great Red Oystrich Makes All Chemists Sane
+#
+@    title "Partial density"
+@    xaxis  label "Average coordinate (nm)"
+@    yaxis  label "Density (kg m\S-3\N)"
+@TYPE xy
+@ view 0.15, 0.15, 0.75, 0.85
+@ legend on
+@ legend box on
+@ legend loctype view
+@ legend 0.78, 0.8
+@ legend length 2
+@ s0 legend "PROTEIN"
+    0.099602           4.0805
+    0.298806          5.07143
+     0.49801          6.31767
+    0.697214           6.4417
+    0.896418          7.87762
+     1.09562          7.20337
+     1.29483           7.3119
+     1.49403          7.56505
+     1.69323          8.27322
+     1.89244          9.30324
+     2.09164            10.67
+     2.29084          11.9421
+     2.49005          12.0534
+     2.68925          10.1108
+     2.88846          7.79449
+     3.08766          6.56415
+     3.28686          5.40706
+     3.48607          4.58479
+     3.68527          4.41384
+     3.88448          4.63541
+     4.08368          5.12058
+     4.28288          6.67872
+     4.48209          8.00095
+     4.68129          10.0198
+      4.8805          10.1594
+      5.0797          10.9805
+      5.2789          10.5173
+     5.47811          10.0099
+     5.67731          9.95617
+     5.87652          9.40035
+     6.07572          10.0775
+     6.27492          10.6058
+     6.47413          9.94668
+     6.67333          9.18779
+     6.87253          8.19322
+     7.07174          7.79059
+     7.27094          8.28725
+     7.47015          8.73522
+     7.66935          8.01025
+     7.86855          6.16262
+     8.06776          3.91021
+     8.26696          2.16653
+     8.46617          0.91906
+     8.66537         0.348596
+     8.86457         0.216095
+     9.06378         0.337105
+     9.26298         0.553959
+     9.46219         0.986464
+     9.66139          1.75177
+     9.86059          2.66522
